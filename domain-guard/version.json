@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.1",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.1.x86_64.fpk",
-  "releaseNotes": "1.6.1：接入域名哨兵遗留的公开 API 平台——DnsNeko（用户名 + API Key，解析记录管理并自动同步名下域名到期日）、HapDNS（Bearer Token，解析记录管理）、Stackryze（Bearer PAT，批量原子记录更新）、DigitalPlat One（Bearer Key，只读同步永久免费域名）；DNS 解析与 DDNS 账号下拉自动覆盖新平台；账号卡片按牛管家风格标注能力（解析 / DDNS / 到期同步 / 续费），标签栏支持横向滚动。",
+  "latestVersion": "1.6.2",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.2.x86_64.fpk",
+  "releaseNotes": "1.6.2：平台账号从设置弹窗拆为独立一级页面，桌面标签与移动端底部导航均可直达；账号卡片按牛管家风格双列排版并标注能力（解析 / DDNS / 到期同步 / 续费）；统计卡改为彩色圆角卡片；平台 API 调用超时由 15 秒放宽到 30 秒，缓解慢网关导致的 context deadline exceeded。",
   "publishedAt": "2026-12-06",
-  "sha256": "9d6e81e1babe9afb9c68302bedffc2db9ddaba6fdad923fe05e4dedc3c61d14d"
+  "sha256": "60288aaeb54d58ab7e78675677881f21b7598eecf6f1b3b6edfc48fe39a0885a"
 }
