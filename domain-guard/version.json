@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.7.2",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.7.2.x86_64.fpk",
-  "releaseNotes": "1.7.2：错误提示中文化——统一翻译网络超时、连接被拒、域名解析失败、连接中断、证书/TLS 校验失败、返回格式异常、鉴权/无权限/不存在/限流/上游 5xx 等底层英文错误；响应报文、台账与各规则错误记录在出口处统一套用中文文案，已含中文的业务错误保留原文；前端对本机服务不可达与常见 HTTP 状态码给出中文兜底提示。",
+  "latestVersion": "1.8.0",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.8.0.x86_64.fpk",
+  "releaseNotes": "1.8.0：新增「浏览器会话」账号类型，面向无 API 平台——持久化登录 Cookie（AES-256-GCM 加密落盘），回放会话访问域名列表页/接口并解析入库；支持 JSON 与 HTML 两种解析，可自定义域名/到期日正则；双凭证账号可附加可选会话 Cookie；401/403 给出会话失效中文提示，会话 Cookie 一律脱敏回显。",
   "publishedAt": "2026-12-06",
-  "sha256": "0780dffedb5d7e0c067873e9d712526447556a97bfcf05675ebe9552870d49f5"
+  "sha256": "d7a92f57611d02cafe828cd7a2ede6d69b213ae919d7dd61b22bfe6b24a8cf48"
 }
