@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.7.1",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.7.1.x86_64.fpk",
-  "releaseNotes": "1.7.1：优化飞牛证书库推送——证书按 <域名>/<时间戳>/ 落盘并同时写入 .crt/.key 与 fullchain.pem/privkey.pem 兼容文件名，原子写入、私钥 0600/证书 0644，自动清理旧版本目录；部署后注册更新网关证书配置 network_gateway_cert.conf 并重载服务。新增证书库检测与双向同步：扫描库内已有证书，台账标注库内存在与有效期一致性，库内缺失台账证书自动回纳为系统库记录；支持手动扫描，巡检周期自动对账。",
+  "latestVersion": "1.7.2",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.7.2.x86_64.fpk",
+  "releaseNotes": "1.7.2：错误提示中文化——统一翻译网络超时、连接被拒、域名解析失败、连接中断、证书/TLS 校验失败、返回格式异常、鉴权/无权限/不存在/限流/上游 5xx 等底层英文错误；响应报文、台账与各规则错误记录在出口处统一套用中文文案，已含中文的业务错误保留原文；前端对本机服务不可达与常见 HTTP 状态码给出中文兜底提示。",
   "publishedAt": "2026-12-06",
-  "sha256": "5bc6a15c0aec4bbc4593e94223f023981f0afeef26658e95ea79b2025793462c"
+  "sha256": "0780dffedb5d7e0c067873e9d712526447556a97bfcf05675ebe9552870d49f5"
 }
