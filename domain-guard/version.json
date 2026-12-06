@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.3",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.3.x86_64.fpk",
-  "releaseNotes": "1.6.3：账号弹窗的平台类型由下拉框改为分组图标卡片选择（台账同步 / 解析与 DDNS / 其他），各平台独立成卡；出站 HTTP 统一走带公共 DNS 兜底解析、IPv4 优先的共享客户端，缓解系统 DNS 异常或 IPv6 不可用导致的 context deadline exceeded；ACME 目录加载超时放宽到 20 秒。",
+  "latestVersion": "1.6.4",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.4.x86_64.fpk",
+  "releaseNotes": "1.6.4：证书签发链路质检修复——系统 DNS 解析加 4 秒硬超时后自动切换公共 DNS 兜底，避免路由器 DNS 挂死时整链路 context deadline exceeded；出站 HTTP 支持读取 HTTP_PROXY/HTTPS_PROXY 代理环境变量；ACME nonce 获取失败立即中止并明确报错；CSR 显式携带公钥；拨号 IPv4 优先。",
   "publishedAt": "2026-12-06",
-  "sha256": "8f73b7f4e3f1cc149073828bc668e9359de73c5f9eb6ee9d4ff79652dbeabd5e"
+  "sha256": "6b4fe72c7867a0ba3a50f3d32a253d67473fb9b03ce8f911ec42795628036d07"
 }
