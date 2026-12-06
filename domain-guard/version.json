@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.7.0",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.7.0.x86_64.fpk",
-  "releaseNotes": "1.7.0：安全收口——台账/设置/账号接口不再下发明文凭证，账号 Key、Secret、飞书/Webhook 签名密钥、AI 网关密钥统一返回固定掩码，真实密钥仅保留在内存与加密落盘数据中；账号、反代、AI 与通知密钥改为留空即保留原值，编辑弹窗不再回填明文；修复飞书/Webhook 密钥在设置部分提交时被空值覆盖的问题；响应回显同步脱敏。",
+  "latestVersion": "1.7.1",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.7.1.x86_64.fpk",
+  "releaseNotes": "1.7.1：优化飞牛证书库推送——证书按 <域名>/<时间戳>/ 落盘并同时写入 .crt/.key 与 fullchain.pem/privkey.pem 兼容文件名，原子写入、私钥 0600/证书 0644，自动清理旧版本目录；部署后注册更新网关证书配置 network_gateway_cert.conf 并重载服务。新增证书库检测与双向同步：扫描库内已有证书，台账标注库内存在与有效期一致性，库内缺失台账证书自动回纳为系统库记录；支持手动扫描，巡检周期自动对账。",
   "publishedAt": "2026-12-06",
-  "sha256": "64c67783aee2d309137ca913ae76e03769ce00327403e75b35272e947595a1c6"
+  "sha256": "5bc6a15c0aec4bbc4593e94223f023981f0afeef26658e95ea79b2025793462c"
 }
