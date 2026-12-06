@@ -1,6 +1,7 @@
 {
-  "latestVersion": "1.4.0",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.4.0.x86_64.fpk",
-  "releaseNotes": "域名台账、到期提醒、DNS 解析记录管理、自动续费、DDNS 动态解析与应用更新检查。",
-  "publishedAt": "2026-12-06"
+  "latestVersion": "1.5.0",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.5.0.x86_64.fpk",
+  "releaseNotes": "新增证书管理：DNSHE DNS-01 完成 Let's Encrypt 签发、临期自动续期、手工导入导出，并可部署到飞牛系统证书目录；新增反向代理：按外网域名转发到内网上游，支持 WebSocket、Basic 认证、路径拦截与上游健康探测；应用改为 root 安装以支持 80/443 监听与系统证书写入。",
+  "publishedAt": "2026-12-06",
+  "sha256": "ffda8024c0abdaedf1af6e622b0f15312665471b14ef679eba9c122fd10d8c82"
 }
