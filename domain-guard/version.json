@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.7",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.7.x86_64.fpk",
-  "releaseNotes": "1.6.7：DDNS 动态解析面向全部已接入解析服务商，不再绑定 DNSHE；DDNS 只写动态解析记录，不进入域名台账、不参与到期巡查。更新既有记录时补齐主机名 / 记录类型字段，兼容 DNSPod、阿里云等需完整表单的修改接口；账号类型网格中 DnsNeko 归入解析 / DDNS 分组。",
+  "latestVersion": "1.6.8",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.8.x86_64.fpk",
+  "releaseNotes": "1.6.8：新增 AI 运维建议，接入 OpenAI 兼容网关（DeepSeek / 通义 / New-API 等），汇总台账、证书、反代、DDNS 与账号状态给出优先级建议；网关地址、模型、密钥与自定义提示词可配置，密钥落盘加密，未配置或离线时明确降级提示。设置项补齐边界校验：阈值/巡检间隔/续费年限/TTL 区间收紧，反代端口校验 1–65535，部分提交时 HTTP 端口回退原值；复核兼容性：纯标准库、无外部运行时依赖，前端保持 ES2017 兼容。",
   "publishedAt": "2026-12-06",
-  "sha256": "510fbc36ee6e8ee1707740b88401966fd03ef1857a629f7b8c178f51f9e5c8df"
+  "sha256": "46e67849dc0d01e8ad82ccc7dee4c9faaa590b1059e65ea5aecc1100333e4ec1"
 }
