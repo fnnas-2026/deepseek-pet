@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.5",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.5.x86_64.fpk",
-  "releaseNotes": "1.6.5：账号页按平台分组展示，同一平台多个账号在组内分列管理；账号密钥、Webhook 密钥、反代认证口令与证书私钥落盘 AES-256-GCM 加密，本机密钥 0600 保管，旧明文自动迁移；DDNS / 证书下拉仅列出已启用且支持对应能力的解析账号，补充公网 IP 探测源，编辑账号时空密钥不再覆盖原值；更新弹窗内置版本更新日志，离线可查历史改动。",
+  "latestVersion": "1.6.6",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.6.x86_64.fpk",
+  "releaseNotes": "1.6.6：全量审计加固——停用账号不再进入 DNS / DDNS / 证书下拉与接口调用；证书导入校验证书与私钥是否匹配；反代规则禁止外网域名重复；TTL 统一规范到 60–86400 秒；DNS-01 证书签发放开到全部已接入解析服务商，不再仅限 DNSHE 解析；新建非手工账号必填 API Key / Token；主巡检周期按设置间隔首轮生效。",
   "publishedAt": "2026-12-06",
-  "sha256": "edf0f0a212d34a7bc9700e36d855f18141c02984412d8d6929de943019ff0082"
+  "sha256": "031db65b4f53b0a14d8027124770a03387e6909f0ecaf015170ae98830613383"
 }
