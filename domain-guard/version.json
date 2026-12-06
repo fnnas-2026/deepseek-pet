@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.6",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.6.x86_64.fpk",
-  "releaseNotes": "1.6.6：全量审计加固——停用账号不再进入 DNS / DDNS / 证书下拉与接口调用；证书导入校验证书与私钥是否匹配；反代规则禁止外网域名重复；TTL 统一规范到 60–86400 秒；DNS-01 证书签发放开到全部已接入解析服务商，不再仅限 DNSHE 解析；新建非手工账号必填 API Key / Token；主巡检周期按设置间隔首轮生效。",
+  "latestVersion": "1.6.7",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.7.x86_64.fpk",
+  "releaseNotes": "1.6.7：DDNS 动态解析面向全部已接入解析服务商，不再绑定 DNSHE；DDNS 只写动态解析记录，不进入域名台账、不参与到期巡查。更新既有记录时补齐主机名 / 记录类型字段，兼容 DNSPod、阿里云等需完整表单的修改接口；账号类型网格中 DnsNeko 归入解析 / DDNS 分组。",
   "publishedAt": "2026-12-06",
-  "sha256": "031db65b4f53b0a14d8027124770a03387e6909f0ecaf015170ae98830613383"
+  "sha256": "510fbc36ee6e8ee1707740b88401966fd03ef1857a629f7b8c178f51f9e5c8df"
 }
