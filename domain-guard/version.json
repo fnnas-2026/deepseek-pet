@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.9",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.9.x86_64.fpk",
-  "releaseNotes": "1.6.9：全量审计加固——数据读写加读写锁，后台巡检与视图渲染走快照副本避免并发遍历；删除账号时清理悬空归属、移除引用它的 DDNS 规则并解除证书绑定。修复：编辑域名改名校验重名；续费年限规范 1–10；切换账号类型清理残留 Secret；AI 网关地址校验协议；请求体限制 1 MiB；巡检周期保存后无需重启即生效。前端视觉打磨：卡片阴影悬浮、输入聚焦态、弹窗动效、日志分级着色、底部导航指示条与细滚动条。",
+  "latestVersion": "1.7.0",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.7.0.x86_64.fpk",
+  "releaseNotes": "1.7.0：安全收口——台账/设置/账号接口不再下发明文凭证，账号 Key、Secret、飞书/Webhook 签名密钥、AI 网关密钥统一返回固定掩码，真实密钥仅保留在内存与加密落盘数据中；账号、反代、AI 与通知密钥改为留空即保留原值，编辑弹窗不再回填明文；修复飞书/Webhook 密钥在设置部分提交时被空值覆盖的问题；响应回显同步脱敏。",
   "publishedAt": "2026-12-06",
-  "sha256": "3d1ab33095b0492a26938f7a386da8a6ced76506b168808c94aabffc32c4a67a"
+  "sha256": "64c67783aee2d309137ca913ae76e03769ce00327403e75b35272e947595a1c6"
 }
