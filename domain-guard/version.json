@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.4",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.4.x86_64.fpk",
-  "releaseNotes": "1.6.4：证书签发链路质检修复——系统 DNS 解析加 4 秒硬超时后自动切换公共 DNS 兜底，避免路由器 DNS 挂死时整链路 context deadline exceeded；出站 HTTP 支持读取 HTTP_PROXY/HTTPS_PROXY 代理环境变量；ACME nonce 获取失败立即中止并明确报错；CSR 显式携带公钥；拨号 IPv4 优先。",
+  "latestVersion": "1.6.5",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.5.x86_64.fpk",
+  "releaseNotes": "1.6.5：账号页按平台分组展示，同一平台多个账号在组内分列管理；账号密钥、Webhook 密钥、反代认证口令与证书私钥落盘 AES-256-GCM 加密，本机密钥 0600 保管，旧明文自动迁移；DDNS / 证书下拉仅列出已启用且支持对应能力的解析账号，补充公网 IP 探测源，编辑账号时空密钥不再覆盖原值；更新弹窗内置版本更新日志，离线可查历史改动。",
   "publishedAt": "2026-12-06",
-  "sha256": "6b4fe72c7867a0ba3a50f3d32a253d67473fb9b03ce8f911ec42795628036d07"
+  "sha256": "edf0f0a212d34a7bc9700e36d855f18141c02984412d8d6929de943019ff0082"
 }
