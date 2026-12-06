@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.0",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.0.x86_64.fpk",
-  "releaseNotes": "1.6.0：DNS 解析管理与 DDNS 新增 Cloudflare、DNSPod 腾讯云、阿里云 DNS 三家服务商，凭 API 密钥即可添加；更新检查增加 GitHub 直连 → jsDelivr CDN → ghproxy 镜像链兜底，规避 raw.githubusercontent.com 被重置导致检查失败；界面按牛管家风格整理服务商标签与凭证字段。",
+  "latestVersion": "1.6.1",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.1.x86_64.fpk",
+  "releaseNotes": "1.6.1：接入域名哨兵遗留的公开 API 平台——DnsNeko（用户名 + API Key，解析记录管理并自动同步名下域名到期日）、HapDNS（Bearer Token，解析记录管理）、Stackryze（Bearer PAT，批量原子记录更新）、DigitalPlat One（Bearer Key，只读同步永久免费域名）；DNS 解析与 DDNS 账号下拉自动覆盖新平台；账号卡片按牛管家风格标注能力（解析 / DDNS / 到期同步 / 续费），标签栏支持横向滚动。",
   "publishedAt": "2026-12-06",
-  "sha256": "012f870b44d9cfda90b7c961dc185f0a7dda694c47a73f4ea33a72e1457b552a"
+  "sha256": "9d6e81e1babe9afb9c68302bedffc2db9ddaba6fdad923fe05e4dedc3c61d14d"
 }
