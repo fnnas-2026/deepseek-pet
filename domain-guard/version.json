@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.5.1",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.5.1.x86_64.fpk",
-  "releaseNotes": "修复系统 DNS 返回 SERVFAIL / 不可达时 RDAP 与 WHOIS 一起失败的问题：增加公共 DNS（223.5.5.5 / 119.29.29.29 / 8.8.8.8）UDP 兜底解析，WHOIS/RDAP 拨号前自动解析到可用 IP；DNS 失败时返回明确中文原因，不再暴露原始 dial 错误。",
+  "latestVersion": "1.6.0",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.6.0.x86_64.fpk",
+  "releaseNotes": "1.6.0：DNS 解析管理与 DDNS 新增 Cloudflare、DNSPod 腾讯云、阿里云 DNS 三家服务商，凭 API 密钥即可添加；更新检查增加 GitHub 直连 → jsDelivr CDN → ghproxy 镜像链兜底，规避 raw.githubusercontent.com 被重置导致检查失败；界面按牛管家风格整理服务商标签与凭证字段。",
   "publishedAt": "2026-12-06",
-  "sha256": "5e215824fa7396716320bd06f8cc6471b5ec81781aada8eb193dda6a7b2240f0"
+  "sha256": "c3ab8f2001ba7161a29e9150d7a757d9c8f6bf47dd81270601cc36f9e075cf70"
 }
