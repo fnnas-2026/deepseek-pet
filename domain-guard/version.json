@@ -1,0 +1,6 @@
+{
+  "latestVersion": "1.4.0",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.4.0.x86_64.fpk",
+  "releaseNotes": "域名台账、到期提醒、DNS 解析记录管理、自动续费、DDNS 动态解析与应用更新检查。",
+  "publishedAt": "2026-12-06"
+}
