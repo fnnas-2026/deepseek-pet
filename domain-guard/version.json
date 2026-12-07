@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.8.1",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.8.1.x86_64.fpk",
-  "releaseNotes": "1.8.1：修复更新检查——旧版遗留的失效/反爬更新源启动时自动回退到内置 GitHub 清单；安装包下载改为多候选探测（GitHub 直连、jsDelivr、ghproxy.net、gh-proxy.com），自动选首个可达地址为主链接，其余作为备用下载地址展示，主链接 404 可手动切换；WHOIS 容错——冷门后缀（如 .cd）在 IANA referral 与域名服务器均不可达时给出「暂不支持在线查询、可手工登记到期日」的中文提示，不再透出裸 DNS 解析错误。",
+  "latestVersion": "1.8.2",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.8.2.x86_64.fpk",
+  "releaseNotes": "1.8.2：平台账号按用途分两区——「域名注册 / 到期同步」与「DNS 解析 / DDNS」，各平台分组常驻展示，未添加的平台也显示占位；DNS / 证书 / DDNS / 台账账号选择器同时显示平台名；飞牛证书库扫描兼容扁平目录与时间戳子目录两种布局，并回纳网关证书配置里注册的证书，多域名（SAN）证书列出全部覆盖域名并去重，库内对账支持按 SAN 匹配已有记录，避免重复导入。",
   "publishedAt": "2026-12-07",
-  "sha256": "2bac9dd1e999ba26fa1da9295640f70cd1776b2d0a72a87591cde1d90a1f572f"
+  "sha256": "724b6d57ad54dea19be0df10a20fa87f286e68ed913478cbdd9b52f408fdcf34"
 }
