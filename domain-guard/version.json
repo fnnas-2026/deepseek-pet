@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.8.0",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.8.0.x86_64.fpk",
-  "releaseNotes": "1.8.0：新增「浏览器会话」账号类型，面向无 API 平台——持久化登录 Cookie（AES-256-GCM 加密落盘），回放会话访问域名列表页/接口并解析入库；支持 JSON 与 HTML 两种解析，可自定义域名/到期日正则；双凭证账号可附加可选会话 Cookie；401/403 给出会话失效中文提示，会话 Cookie 一律脱敏回显。",
-  "publishedAt": "2026-12-06",
-  "sha256": "d7a92f57611d02cafe828cd7a2ede6d69b213ae919d7dd61b22bfe6b24a8cf48"
+  "latestVersion": "1.8.1",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.8.1.x86_64.fpk",
+  "releaseNotes": "1.8.1：修复更新检查——旧版遗留的失效/反爬更新源启动时自动回退到内置 GitHub 清单；安装包下载改为多候选探测（GitHub 直连、jsDelivr、ghproxy.net、gh-proxy.com），自动选首个可达地址为主链接，其余作为备用下载地址展示，主链接 404 可手动切换；WHOIS 容错——冷门后缀（如 .cd）在 IANA referral 与域名服务器均不可达时给出「暂不支持在线查询、可手工登记到期日」的中文提示，不再透出裸 DNS 解析错误。",
+  "publishedAt": "2026-12-07",
+  "sha256": "2bac9dd1e999ba26fa1da9295640f70cd1776b2d0a72a87591cde1d90a1f572f"
 }
