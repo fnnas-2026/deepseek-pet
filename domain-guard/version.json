@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.8.3",
-  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.8.3.x86_64.fpk",
-  "releaseNotes": "1.8.3：平台归类修正——DnsNeko、HapDNS、Stackryze 归为「域名服务商」，与 DNSHE 解析、Cloudflare、DNSPod、阿里云等纯解析 / DDNS 平台分区展示；域名服务商面板内仍可管理解析记录，HapDNS、Stackryze 暂未接入台账自动同步并给出对应中文提示。",
+  "latestVersion": "1.8.4",
+  "downloadUrl": "https://raw.githubusercontent.com/fnnas-2026/deepseek-pet/main/domain-guard/releases/domain-guard-1.8.4.x86_64.fpk",
+  "releaseNotes": "1.8.4：接入 HapDNS、Stackryze 台账自动同步并与现有台账核对，平台侧缺失域名标记待核对不自动删除；自适应同步分档（剩余 <30 天每 5 天、30–60 每 10 天、60–100 每 15 天、>100 / 无到期 / 已过期每 30 天），失败账号 6 小时后重试；自动续费扩展到 HapDNS，0 元免费续期放行不卡预算，仅在可续费窗口内调用，成功后 30 天冷却、失败下轮重试，浏览器会话与无 API 平台保持提醒 + 手动续费。",
   "publishedAt": "2026-12-07",
-  "sha256": "4e5345d071f23b3a005973706c71dea64e0ff531de4bd5bea765915166f6baa1"
+  "sha256": "abdb352ec6439bbb32b97672d054073cb8b2cabc9ff61dbf2309657b16530424"
 }
